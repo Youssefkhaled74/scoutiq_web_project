@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScoutIQ | AI Football Transfer Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-bg"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">SIQ</div>
+      <div>
+        <h1>ScoutIQ</h1>
+        <p>AI Football Transfer Analyzer</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button data-goto="0">Intro</button>
+      <button data-goto="3">Solution</button>
+      <button data-goto="7">SRS</button>
+      <button data-goto="12">Roadmap</button>
+    </nav>
+  </header>
+
+  <main class="deck">
+    <section class="slide active">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Football + AI + Data</span>
+          <h2>ScoutIQ</h2>
+          <h3>Smart decision support for football transfers</h3>
+          <p>
+            ScoutIQ helps football clubs decide whether a target player is suitable
+            before spending millions on a transfer.
+          </p>
+          <div class="hero-actions">
+            <button class="primary" id="startBtn">Start Presentation</button>
+            <button class="secondary" id="demoBtn">Run Demo Analysis</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="pitch">
+            <span class="player p1"></span>
+            <span class="player p2"></span>
+            <span class="player p3"></span>
+            <span class="player p4"></span>
+            <span class="player target"></span>
+            <div class="scan-line"></div>
+          </div>
+          <div class="score-card">
+            <p>AI Fit Score</p>
+            <strong id="heroScore">87%</strong>
+            <span>Recommended: Yes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Problem</span>
+      <h2>Clubs still make expensive transfer mistakes</h2>
+      <div class="cards three">
+        <article>
+          <h3>High Cost</h3>
+          <p>Players can cost millions in transfer fees, salaries, and bonuses.</p>
+        </article>
+        <article>
+          <h3>Incomplete View</h3>
+          <p>Scouting reports may miss tactical fit, injury risk, and market value.</p>
+        </article>
+        <article>
+          <h3>Slow Decisions</h3>
+          <p>Clubs need faster comparison between multiple players and squad needs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Vision</span>
+      <h2>One AI platform for smarter player recruitment</h2>
+      <p class="large">
+        The club enters its squad profile, tactical style, budget, weak positions,
+        medical rules, and target player data. ScoutIQ analyzes everything and gives
+        a clear recommendation.
+      </p>
+      <div class="flow">
+        <div>Club Inputs</div>
+        <span></span>
+        <div>Player Data</div>
+        <span></span>
+        <div>AI Analysis</div>
+        <span></span>
+        <div>Decision Report</div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Core Idea</span>
+      <h2>What the club can add</h2>
+      <div class="cards two">
+        <article>
+          <h3>Club Parameters</h3>
+          <ul>
+            <li>Preferred formation and playing style</li>
+            <li>Budget and salary limits</li>
+            <li>Current squad strengths and weaknesses</li>
+            <li>Age profile and future planning</li>
+            <li>Medical and injury tolerance</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Player Parameters</h3>
+          <ul>
+            <li>Position, age, nationality, foot</li>
+            <li>Goals, assists, xG, xA, passing, pressing</li>
+            <li>Heatmaps and tactical role</li>
+            <li>Injury history and minutes played</li>
+            <li>Market value, salary, contract length</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">AI Engine</span>
+      <h2>How the AI decides if the player is suitable</h2>
+      <div class="analytics-grid">
+        <div class="metric"><strong>92</strong><span>Technical Fit</span></div>
+        <div class="metric"><strong>84</strong><span>Tactical Fit</span></div>
+        <div class="metric"><strong>77</strong><span>Financial Fit</span></div>
+        <div class="metric"><strong>71</strong><span>Risk Score</span></div>
+      </div>
+      <p class="large">
+        The system calculates a final fit score using weighted factors and explains
+        the reason behind the recommendation.
+      </p>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Features</span>
+      <h2>Main system features</h2>
+      <div class="cards three">
+        <article><h3>Player Fit Score</h3><p>Final percentage showing how suitable the player is.</p></article>
+        <article><h3>Comparison Mode</h3><p>Compare target players side by side.</p></article>
+        <article><h3>AI Report</h3><p>Explains strengths, risks, and negotiation advice.</p></article>
+        <article><h3>Squad Gap Analysis</h3><p>Finds positions that need reinforcement.</p></article>
+        <article><h3>Risk Detection</h3><p>Highlights injuries, age curve, and salary pressure.</p></article>
+        <article><h3>Transfer Recommendation</h3><p>Buy, loan, monitor, or reject.</p></article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Live Demo Concept</span>
+      <h2>Sample AI transfer analysis</h2>
+      <div class="demo-box">
+        <div>
+          <h3>Target Player</h3>
+          <p><strong>Name:</strong> Alex Moreno</p>
+          <p><strong>Position:</strong> Right Winger</p>
+          <p><strong>Age:</strong> 23</p>
+          <p><strong>Market Value:</strong> €18M</p>
+        </div>
+        <div>
+          <h3>AI Result</h3>
+          <div class="ring" id="demoRing">87%</div>
+          <p id="demoText">Strong match for high pressing 4-3-3 system.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">SRS Overview</span>
+      <h2>Software Requirements Specification</h2>
+      <div class="cards two">
+        <article>
+          <h3>Purpose</h3>
+          <p>
+            Build an AI-based web platform that helps football clubs evaluate
+            transfer targets using data-driven analysis.
+          </p>
+        </article>
+        <article>
+          <h3>Target Users</h3>
+          <ul>
+            <li>Club management</li>
+            <li>Scouting department</li>
+            <li>Technical director</li>
+            <li>Coach and analysis team</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Functional Requirements</span>
+      <h2>What the system must do</h2>
+      <div class="requirements">
+        <p><b>FR-01:</b> User can create and manage club profile.</p>
+        <p><b>FR-02:</b> User can add tactical, financial, and squad parameters.</p>
+        <p><b>FR-03:</b> User can add or import player data.</p>
+        <p><b>FR-04:</b> System calculates player fit score.</p>
+        <p><b>FR-05:</b> System generates AI recommendation report.</p>
+        <p><b>FR-06:</b> User can compare multiple players.</p>
+        <p><b>FR-07:</b> User can export report as PDF.</p>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Non-Functional Requirements</span>
+      <h2>Quality requirements</h2>
+      <div class="cards three">
+        <article><h3>Performance</h3><p>Analysis result should appear quickly after data submission.</p></article>
+        <article><h3>Security</h3><p>Club data and player reports must be protected.</p></article>
+        <article><h3>Scalability</h3><p>System should support many clubs and large player datasets.</p></article>
+        <article><h3>Usability</h3><p>Dashboard must be simple for non-technical football staff.</p></article>
+        <article><h3>Accuracy</h3><p>AI recommendations should explain the reasoning clearly.</p></article>
+        <article><h3>Availability</h3><p>Platform should be available for scouts during transfer windows.</p></article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">System Modules</span>
+      <h2>Project architecture</h2>
+      <div class="modules">
+        <div>Frontend Dashboard</div>
+        <div>Club Profile Module</div>
+        <div>Player Database</div>
+        <div>AI Recommendation Engine</div>
+        <div>Report Generator</div>
+        <div>Admin Panel</div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Tech Stack</span>
+      <h2>Suggested technologies</h2>
+      <div class="cards two">
+        <article>
+          <h3>MVP Version</h3>
+          <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Local JSON data</li>
+            <li>Simple scoring algorithm</li>
+            <li>PDF export later</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Advanced Version</h3>
+          <ul>
+            <li>React or Next.js</li>
+            <li>Node.js / Express API</li>
+            <li>Python AI service</li>
+            <li>PostgreSQL database</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Roadmap</span>
+      <h2>Implementation plan</h2>
+      <div class="timeline">
+        <div><b>Phase 1</b><span>UI prototype and presentation website</span></div>
+        <div><b>Phase 2</b><span>Club/player forms and scoring logic</span></div>
+        <div><b>Phase 3</b><span>AI report generator and player comparison</span></div>
+        <div><b>Phase 4</b><span>Database, authentication, and export tools</span></div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Business Value</span>
+      <h2>Why clubs would use ScoutIQ</h2>
+      <div class="value">
+        <h3>ScoutIQ reduces transfer risk and improves recruitment decisions.</h3>
+        <p>
+          It combines scouting experience with AI analysis to help clubs buy smarter,
+          avoid unsuitable players, and defend decisions with clear data.
+        </p>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="badge">Final Slide</span>
+      <h2>Scout smarter. Spend smarter. Win smarter.</h2>
+      <p class="large">
+        ScoutIQ turns football transfer decisions from opinion-only discussions into
+        evidence-based AI recommendations.
+      </p>
+      <button class="primary" id="restartBtn">Restart</button>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <button id="prevBtn">← Previous</button>
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+    <span id="counter">1 / 14</span>
+    <button id="nextBtn">Next →</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
